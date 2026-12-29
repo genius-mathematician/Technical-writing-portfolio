@@ -6,9 +6,9 @@ Each project pairs **writing** with **technical review**. Every sample ends with
 
 | # | Project | Domain | Shows |
 |---|---|---|---|
-| 1 | [mcu-tool: Embedded CLI & Flashing Guide](project-1-embedded-cli-flashing-guide.md) | ESP32 / STM32 firmware flashing | CLI help text, error-message design, protocol-level diff review |
-| 2 | [ArmLink Controller API Reference](project-2-robotic-arm-api-reference.md) | 6-DOF robotic arm, REST API | Endpoint reference, fault and state-machine spec, rubric-based scoring |
-| 3 | [AMR Diagnostic & Log Evaluation](project-3-amr-log-evaluation-case-study.md) | ROS 2 mobile robot | Log analysis, style-guide enforcement, tagged preference judgements |
+| 1 | [mcu-tool: Embedded CLI & Flashing Guide](https://github.com/genius-mathematician/Embedded-CLI-Flashing-Tool-Guide) | ESP32 / STM32 firmware flashing | CLI help text, error-message design, protocol-level diff review |
+| 2 | [ArmLink Controller API Reference](https://github.com/genius-mathematician/ArmLink-Controller-API-Reference) | 6-DOF robotic arm, REST API | Endpoint reference, fault and state-machine spec, rubric-based scoring |
+| 3 | [AMR Diagnostic & Log Evaluation](https://github.com/genius-mathematician/AMR-Diagnostic-Log-Evaluation) | ROS 2 mobile robot | Log analysis, style-guide enforcement, tagged preference judgements |
 
 > These are illustrative samples. The tools, API and robot are designed for the portfolio. The hardware and protocol behaviour they describe (STM32 bootloader per ST AN3155, ESP32 ROM loader, CANopen, ROS 2 Humble, tf2) reflects real systems.
 
